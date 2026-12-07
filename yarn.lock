@@ -1,0 +1,19 @@
+{
+  "__metadata": {
+    "version": 9
+  },
+  "project": {
+    "workspaces": {
+      "renovate-47215-repro": "24efd84ce51dbae63d549c86af9179f5d44f200309149f4f2b32051b3e13e6e7ab47c2885452e103092559548361fb280afb509acd5f4eab4c20d761c00e4161"
+    }
+  },
+  "entries": {
+    "acorn@npm:8.18.0": {
+      "checksum": "19e7fe82eda8f6ed20082773f3f50a98633c19c92468a9b338f9a640173d75aec386b83f0c4b1a53216561f350469e553243d5d012e9cd80d2d087e8dd4d49da",
+      "resolution": {
+        "resolution": "acorn@npm:8.18.0",
+        "version": "8.18.0"
+      }
+    }
+  }
+}

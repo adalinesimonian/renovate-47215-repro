@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "acorn": "8.18.0"
+  },
+  "name": "renovate-47215-repro",
+  "packageManager": "yarn@6.0.0-rc.22"
+}
